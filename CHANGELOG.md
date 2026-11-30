@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## 2.2.6 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 2.2.5 — 2026-11-20
 
 - Cardurile de puzzle: butonul 3D «🌌» ieșea din card cu 15–25 px la lățimea de 320 px (în engleză și franceză, unde eticheta categoriei este mai lungă); eticheta se taie acum cu elipsă (textul complet rămâne în indiciul de la trecerea cursorului), spațierea literelor este mai mică pe ecrane înguste, iar butonul nu se mai micșorează (constatat cu bateria adversarială, 20 noiembrie 2026)
