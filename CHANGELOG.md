@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## Nelansat — 2026-11-30
+
+- Clarificări în cele 8 README: secțiunea „Confidențialitate și rețea” listează acum toate cele patru chei `localStorage` (`progress`, `lang`, `tut`, `levels`), așa cum apar în `app.json` și în cod; rezumatul final nu mai citează vechea cheie `cosmos108`; afirmația „interfața este în română” este înlocuită cu „8 limbi”. Textele neromâne sunt asistate de IA. Codul aplicației nu s-a modificat.
+
 ## 2.2.5 — 2026-11-20
 
 - Cardurile de puzzle: butonul 3D «🌌» ieșea din card cu 15–25 px la lățimea de 320 px (în engleză și franceză, unde eticheta categoriei este mai lungă); eticheta se taie acum cu elipsă (textul complet rămâne în indiciul de la trecerea cursorului), spațierea literelor este mai mică pe ecrane înguste, iar butonul nu se mai micșorează (constatat cu bateria adversarială, 20 noiembrie 2026)

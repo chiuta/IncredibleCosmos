@@ -18,7 +18,7 @@ Limbile interfeței: **Română, English, Français, Italiano, Español, Portugu
 
 ## Ce este
 
-Un joc de puzzle bazat pe gravitație: plasezi planete, stele și alte obiecte astfel încât gravitația lor să ghideze o cometă către țintă. Aplicația conține 108 puzzle-uri în 12 categorii tematice, cu trei niveluri de dificultate (Ușor, Mediu, Greu) și evaluare de la una la trei stele. Interfața este în limba română; titlul afișat este „The Incredible Cosmos · 108 Puzzle-uri Cosmice”.
+Un joc de puzzle bazat pe gravitație: plasezi planete, stele și alte obiecte astfel încât gravitația lor să ghideze o cometă către țintă. Aplicația conține 108 puzzle-uri în 12 categorii tematice, cu trei niveluri de dificultate (Ușor, Mediu, Greu) și evaluare de la una la trei stele. Interfața există în 8 limbi (vezi mai sus); în interfața în română titlul afișat este „The Incredible Cosmos · 108 Puzzle-uri Cosmice”.
 
 ## Cum funcționează jocul
 
@@ -62,7 +62,7 @@ Nu conduci cometa. Ea pornește pe direcția săgeții, iar gravitația face res
 
 ## Confidențialitate și rețea
 
-- **Stocare locală (localStorage):** o singură cheie, `incrediblecosmos.progress`, cu stelele câștigate la fiecare puzzle. Nu părăsește dispozitivul.
+- **Stocare locală (localStorage):** patru chei, toate pe dispozitiv și netrimise nicăieri: `incrediblecosmos.progress` (stelele câștigate la fiecare puzzle), `incrediblecosmos.lang` (limba interfeței), `incrediblecosmos.tut` (dacă panoul „Cum se joacă” a fost deja afișat) și `incrediblecosmos.levels` (nivelurile salvate din editorul de niveluri).
 - **Rețea:** React 18 și Three.js r128 sunt incluse în fișier (fără CDN). Aplicația nu face cereri către servere terțe și nu are analytics. Linkurile către alexio.tf, Buy Me a Coffee se deschid doar la clic. Politica CSP a paginii permite scripturile doar pe bază de hash SHA-256 (fără `'unsafe-inline'` pentru script) și restricționează conexiunile la `connect-src 'self'` (strâns în auditul din runda 2, după verificarea codului: nicio cerere către exterior); linkurile externe sunt simple ancore.
 
 ## Rulare locală / offline
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## Rezumat
 
-The Incredible Cosmos este un joc-puzzle gravitațional într-un singur fișier, cu 108 puzzle-uri în 12 categorii tematice: plasezi planete, stele, găuri negre, amplificatoare, vârtejuri și găuri de vierme astfel încât gravitația să ghideze o cometă spre țintă, câștigând până la trei stele. Fiecare puzzle oferă și o vedere procedurală 3D a universului. React și Three.js sunt incluse în fișier; progresul se păstrează în localStorage (cheia cosmos108) și nu se contactează gazde terțe. Interfață în română. Licență MIT.
+The Incredible Cosmos este un joc-puzzle gravitațional într-un singur fișier, cu 108 puzzle-uri în 12 categorii tematice: plasezi planete, stele, găuri negre, amplificatoare, vârtejuri și găuri de vierme astfel încât gravitația să ghideze o cometă spre țintă, câștigând până la trei stele. Fiecare puzzle oferă și o vedere procedurală 3D a universului. React și Three.js sunt incluse în fișier; progresul se păstrează în localStorage (chei `incrediblecosmos.*`, vezi „Confidențialitate și rețea”) și nu se contactează gazde terțe. Interfață în 8 limbi. Licență MIT.

@@ -60,7 +60,7 @@ El intento fracasa si un agujero negro se traga el cometa o si este sale de la z
 
 ## Privacidad y red
 
-- **Almacenamiento local (localStorage):** una sola clave, `incrediblecosmos.progress`, con las estrellas ganadas en cada rompecabezas. No sale del dispositivo.
+- **Almacenamiento local (localStorage):** cuatro claves, todas en el dispositivo y nunca enviadas a ningún sitio: `incrediblecosmos.progress` (estrellas ganadas en cada rompecabezas), `incrediblecosmos.lang` (idioma de la interfaz), `incrediblecosmos.tut` (si el panel «Cómo se juega» ya se mostró) y `incrediblecosmos.levels` (niveles guardados desde el editor de niveles). (Texto asistido por IA.)
 - **Red:** React 18 y Three.js r128 están incluidos en el archivo (sin CDN). La aplicación no realiza solicitudes a servidores de terceros y no tiene analítica. Los enlaces a alexio.tf y Buy Me a Coffee se abren solo al hacer clic. La política CSP de la página permite los scripts solo mediante hash SHA-256 (sin `'unsafe-inline'` para scripts) y restringe las conexiones a `connect-src 'self'` (ajustada en la auditoría de la ronda 2, tras comprobar el código: ninguna solicitud al exterior); los enlaces externos son simples anclas.
 
 ## Ejecución local / sin conexión
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumen
 
-The Incredible Cosmos es un juego de rompecabezas de gravedad en un único archivo, con 108 rompecabezas en 12 categorías temáticas: coloca planetas, estrellas, agujeros negros, boosters, vórtices y wormholes para que la gravedad dirija un cometa hasta su objetivo, ganando hasta tres estrellas. Cada rompecabezas ofrece además una vista procedural del universo en 3D. React y Three.js están incluidos; el progreso se guarda en localStorage (clave cosmos108) y no se contacta con ningún host de terceros. Interfaz en rumano. Licencia MIT.
+The Incredible Cosmos es un juego de rompecabezas de gravedad en un único archivo, con 108 rompecabezas en 12 categorías temáticas: coloca planetas, estrellas, agujeros negros, boosters, vórtices y wormholes para que la gravedad dirija un cometa hasta su objetivo, ganando hasta tres estrellas. Cada rompecabezas ofrece además una vista procedural del universo en 3D. React y Three.js están incluidos; el progreso se guarda en localStorage (claves `incrediblecosmos.*`, véase la sección de privacidad y red) y no se contacta con ningún host de terceros. Interfaz en 8 idiomas. Licencia MIT.

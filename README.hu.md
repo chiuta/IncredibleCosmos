@@ -60,7 +60,7 @@ A kísérlet kudarcba fullad, ha egy fekete lyuk elnyeli az üstököst, vagy az
 
 ## Adatvédelem és hálózat
 
-- **Helyi tárolás (localStorage):** egyetlen kulcs, a `incrediblecosmos.progress`, az egyes fejtörőknél szerzett csillagokkal. Nem hagyja el az eszközt.
+- **Helyi tárolás (localStorage):** négy kulcs, mind az eszközön marad, és sehová sem kerül elküldésre: `incrediblecosmos.progress` (az egyes fejtörőknél szerzett csillagok), `incrediblecosmos.lang` (a felület nyelve), `incrediblecosmos.tut` (megjelent-e már a „Hogyan kell játszani” panel) és `incrediblecosmos.levels` (a pályaszerkesztőből mentett pályák). (MI-vel segített szöveg.)
 - **Hálózat:** a React 18 és a Three.js r128 a fájlba van építve (CDN nélkül). Az alkalmazás nem küld kéréseket harmadik fél szervereinek, és nincs analitikája. Az alexio.tf és a Buy Me a Coffee hivatkozásai csak kattintásra nyílnak meg. Az oldal CSP-szabályzata a szkripteket csak SHA-256 ellenőrzőösszeg alapján engedélyezi (szkriptekhez nincs `'unsafe-inline'`), és a kapcsolatokat a `connect-src 'self'` irányelvre korlátozza (a 2. forduló auditján szigorítva, a kód ellenőrzése után: nincs kérés kifelé); a külső hivatkozások egyszerű horgonyok.
 
 ## Helyi futtatás / offline
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-A The Incredible Cosmos egyfájlos gravitációs fejtörőjáték 108 fejtörővel 12 tematikus kategóriában: helyezz el bolygókat, csillagokat, fekete lyukakat, boostereket, örvényeket és wormholeokat úgy, hogy a gravitáció egy üstököst a céljához vezessen, akár három csillagot is szerezve. Minden fejtörő procedurális 3D univerzumnézetet is kínál. A React és a Three.js be van építve; a haladás a localStorage-ban marad (cosmos108 kulcs), és nem veszi fel a kapcsolatot harmadik fél hosztjával. Román nyelvű felület. MIT licenc.
+A The Incredible Cosmos egyfájlos gravitációs fejtörőjáték 108 fejtörővel 12 tematikus kategóriában: helyezz el bolygókat, csillagokat, fekete lyukakat, boostereket, örvényeket és wormholeokat úgy, hogy a gravitáció egy üstököst a céljához vezessen, akár három csillagot is szerezve. Minden fejtörő procedurális 3D univerzumnézetet is kínál. A React és a Three.js be van építve; a haladás a localStorage-ban marad (`incrediblecosmos.*` kulcsok, lásd az adatvédelmi és hálózati részt), és nem veszi fel a kapcsolatot harmadik fél hosztjával. A felület 8 nyelvű. MIT licenc.

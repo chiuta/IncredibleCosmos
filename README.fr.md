@@ -60,7 +60,7 @@ L'essai échoue si un trou noir engloutit la comète ou si elle quitte la zone d
 
 ## Confidentialité et réseau
 
-- **Stockage local (localStorage) :** une seule clé, `incrediblecosmos.progress`, contenant les étoiles obtenues à chaque énigme. Elle ne quitte pas l'appareil.
+- **Stockage local (localStorage) :** quatre clés, toutes sur l’appareil et jamais envoyées ailleurs : `incrediblecosmos.progress` (étoiles obtenues à chaque énigme), `incrediblecosmos.lang` (langue de l’interface), `incrediblecosmos.tut` (le panneau « Comment jouer » a-t-il déjà été affiché) et `incrediblecosmos.levels` (niveaux enregistrés depuis l’éditeur de niveaux). (Texte assisté par IA.)
 - **Réseau :** React 18 et Three.js r128 sont inclus dans le fichier (pas de CDN). L'application n'envoie aucune requête à des serveurs tiers et n'a pas d'outil d'analyse. Les liens vers alexio.tf et Buy Me a Coffee ne s'ouvrent qu'au clic. La politique CSP de la page n'autorise les scripts que par empreinte SHA-256 (sans `'unsafe-inline'` pour les scripts) et restreint les connexions à `connect-src 'self'` (resserrée lors de l'audit du tour 2, après vérification du code : aucune requête vers l'extérieur) ; les liens externes sont de simples ancres.
 
 ## Exécution locale / hors ligne
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact : alexio@trom.tf
 
 ## Résumé
 
-The Incredible Cosmos est un jeu d'énigmes de gravitation en un seul fichier, avec 108 énigmes réparties en 12 catégories thématiques : placez des planètes, des étoiles, des trous noirs, des boosters, des vortex et des wormholes pour que la gravité guide une comète vers sa cible, et obtenez jusqu'à trois étoiles. Chaque énigme propose aussi une vue d'univers 3D procédurale. React et Three.js sont intégrés ; la progression est conservée dans localStorage (clé cosmos108) et aucun hôte tiers n'est contacté. Interface en roumain. Licence MIT.
+The Incredible Cosmos est un jeu d'énigmes de gravitation en un seul fichier, avec 108 énigmes réparties en 12 catégories thématiques : placez des planètes, des étoiles, des trous noirs, des boosters, des vortex et des wormholes pour que la gravité guide une comète vers sa cible, et obtenez jusqu'à trois étoiles. Chaque énigme propose aussi une vue d'univers 3D procédurale. React et Three.js sont intégrés ; la progression est conservée dans localStorage (clés `incrediblecosmos.*`, voir la section sur la confidentialité et le réseau) et aucun hôte tiers n'est contacté. Interface en 8 langues. Licence MIT.

@@ -60,7 +60,7 @@ Der Versuch scheitert, wenn ein Schwarzes Loch den Kometen verschluckt oder er d
 
 ## Datenschutz und Netzwerk
 
-- **Lokaler Speicher (localStorage):** ein einziger Schlüssel, `incrediblecosmos.progress`, mit den bei jedem Rätsel gewonnenen Sternen. Er verlässt das Gerät nicht.
+- **Lokaler Speicher (localStorage):** vier Schlüssel, alle auf dem Gerät und nirgendwohin gesendet: `incrediblecosmos.progress` (bei jedem Rätsel gewonnene Sterne), `incrediblecosmos.lang` (Oberflächensprache), `incrediblecosmos.tut` (ob das Panel „Wie wird gespielt“ schon angezeigt wurde) und `incrediblecosmos.levels` (im Level-Editor gespeicherte Level). (KI-unterstützter Text.)
 - **Netzwerk:** React 18 und Three.js r128 sind in der Datei enthalten (kein CDN). Die Anwendung sendet keine Anfragen an Server Dritter und hat keine Analyse. Die Links zu alexio.tf und Buy Me a Coffee öffnen sich nur per Klick. Die CSP-Richtlinie der Seite erlaubt Skripte nur per SHA-256-Hash (kein `'unsafe-inline'` für Skripte) und beschränkt Verbindungen auf `connect-src 'self'` (im Audit der Runde 2 nach Prüfung des Codes verschärft: keine Anfragen nach außen); externe Links sind einfache Anker.
 
 ## Lokale Ausführung / offline
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-The Incredible Cosmos ist ein Schwerkraft-Rätselspiel in einer einzigen Datei mit 108 Rätseln in 12 thematischen Kategorien: Platzieren Sie Planeten, Sterne, Schwarze Löcher, Booster, Wirbel und Wormholes so, dass die Schwerkraft einen Kometen zu seinem Ziel lenkt, und verdienen Sie bis zu drei Sterne. Jedes Rätsel bietet zudem eine prozedurale 3D-Ansicht des Universums. React und Three.js sind eingebunden; der Fortschritt wird in localStorage gehalten (Schlüssel cosmos108), und es werden keine Hosts Dritter kontaktiert. Oberfläche auf Rumänisch. MIT-Lizenz.
+The Incredible Cosmos ist ein Schwerkraft-Rätselspiel in einer einzigen Datei mit 108 Rätseln in 12 thematischen Kategorien: Platzieren Sie Planeten, Sterne, Schwarze Löcher, Booster, Wirbel und Wormholes so, dass die Schwerkraft einen Kometen zu seinem Ziel lenkt, und verdienen Sie bis zu drei Sterne. Jedes Rätsel bietet zudem eine prozedurale 3D-Ansicht des Universums. React und Three.js sind eingebunden; der Fortschritt wird in localStorage gehalten (Schlüssel `incrediblecosmos.*`, siehe den Abschnitt zu Datenschutz und Netzwerk), und es werden keine Hosts Dritter kontaktiert. Oberfläche in 8 Sprachen. MIT-Lizenz.

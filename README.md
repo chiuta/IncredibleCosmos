@@ -18,7 +18,7 @@ Interface languages: **Română, English, Français, Italiano, Español, Portugu
 
 ## What it is
 
-A gravity-based puzzle game: you place planets, stars and other objects so that their gravity guides a comet to the target. The app contains 108 puzzles in 12 thematic categories, with three difficulty levels (Easy, Medium, Hard) and a rating from one to three stars. The interface is in Romanian; the displayed title is "The Incredible Cosmos · 108 Puzzle-uri Cosmice".
+A gravity-based puzzle game: you place planets, stars and other objects so that their gravity guides a comet to the target. The app contains 108 puzzles in 12 thematic categories, with three difficulty levels (Easy, Medium, Hard) and a rating from one to three stars. The interface comes in 8 languages (see above); in the Romanian interface the displayed title is "The Incredible Cosmos · 108 Puzzle-uri Cosmice".
 
 ## How the game works
 
@@ -62,7 +62,7 @@ The attempt fails if a black hole swallows the comet or it leaves the play area.
 
 ## Privacy and network
 
-- **Local storage (localStorage):** a single key, `incrediblecosmos.progress`, with the stars earned in each puzzle. It never leaves the device.
+- **Local storage (localStorage):** four keys, all on the device and never sent anywhere: `incrediblecosmos.progress` (stars earned in each puzzle), `incrediblecosmos.lang` (interface language), `incrediblecosmos.tut` (whether the “How to play” panel was already shown) and `incrediblecosmos.levels` (levels saved from the level editor).
 - **Network:** React 18 and Three.js r128 are included in the file (no CDN). The app makes no requests to third-party servers and has no analytics. The links to alexio.tf and Buy Me a Coffee open only on click. The page's CSP policy allows scripts only by SHA-256 hash (no `'unsafe-inline'` for scripts) and restricts connections to `connect-src 'self'` (tightened in the round-2 audit, after checking the code: no requests to the outside); external links are plain anchors.
 
 ## Running locally / offline
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact: alexio@trom.tf
 
 ## Summary
 
-The Incredible Cosmos is a single-file gravity puzzle game with 108 puzzles in 12 themed categories: place planets, stars, black holes, boosters, vortexes and wormholes so gravity steers a comet to its target, earning up to three stars. Each puzzle also offers a procedural 3D universe view. React and Three.js are bundled; progress is kept in localStorage (key cosmos108) and no third-party hosts are contacted. UI in Romanian. MIT licence.
+The Incredible Cosmos is a single-file gravity puzzle game with 108 puzzles in 12 themed categories: place planets, stars, black holes, boosters, vortexes and wormholes so gravity steers a comet to its target, earning up to three stars. Each puzzle also offers a procedural 3D universe view. React and Three.js are bundled; progress is kept in localStorage (keys `incrediblecosmos.*`, see “Privacy and network”) and no third-party hosts are contacted. Interface in 8 languages. MIT licence.
