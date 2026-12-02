@@ -71,7 +71,7 @@ Download `index.html` (approx. 1.1 MB) and open it in a browser; it works withou
 
 ## Licence
 
-MIT — see the LICENSE file.
+Apache-2.0 — see the LICENSE file.
 
 ## Audit
 

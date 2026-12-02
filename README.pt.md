@@ -69,7 +69,7 @@ Descarregue `index.html` (cerca de 1,1 MB) e abra-o num navegador; funciona sem 
 
 ## Licença
 
-MIT — consulte o ficheiro LICENSE.
+Apache-2.0 — consulte o ficheiro LICENSE.
 
 ## Auditoria
 
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumo
 
-The Incredible Cosmos é um jogo de quebra-cabeças de gravidade num único ficheiro, com 108 quebra-cabeças em 12 categorias temáticas: coloque planetas, estrelas, buracos negros, boosters, vórtices e wormholes para que a gravidade encaminhe um cometa até ao seu alvo, ganhando até três estrelas. Cada quebra-cabeças oferece ainda uma vista procedimental do universo em 3D. O React e o Three.js estão incluídos; o progresso é guardado em localStorage (chave cosmos108) e não é contactado nenhum anfitrião de terceiros. Interface em romeno. Licença MIT.
+The Incredible Cosmos é um jogo de quebra-cabeças de gravidade num único ficheiro, com 108 quebra-cabeças em 12 categorias temáticas: coloque planetas, estrelas, buracos negros, boosters, vórtices e wormholes para que a gravidade encaminhe um cometa até ao seu alvo, ganhando até três estrelas. Cada quebra-cabeças oferece ainda uma vista procedimental do universo em 3D. O React e o Three.js estão incluídos; o progresso é guardado em localStorage (chave cosmos108) e não é contactado nenhum anfitrião de terceiros. Interface em romeno. Licença Apache-2.0.

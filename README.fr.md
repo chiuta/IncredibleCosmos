@@ -69,7 +69,7 @@ Téléchargez `index.html` (environ 1,1 Mo) et ouvrez-le dans un navigateur ; il
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Audit
 
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contact : alexio@trom.tf
 
 ## Résumé
 
-The Incredible Cosmos est un jeu d'énigmes de gravitation en un seul fichier, avec 108 énigmes réparties en 12 catégories thématiques : placez des planètes, des étoiles, des trous noirs, des boosters, des vortex et des wormholes pour que la gravité guide une comète vers sa cible, et obtenez jusqu'à trois étoiles. Chaque énigme propose aussi une vue d'univers 3D procédurale. React et Three.js sont intégrés ; la progression est conservée dans localStorage (clé cosmos108) et aucun hôte tiers n'est contacté. Interface en roumain. Licence MIT.
+The Incredible Cosmos est un jeu d'énigmes de gravitation en un seul fichier, avec 108 énigmes réparties en 12 catégories thématiques : placez des planètes, des étoiles, des trous noirs, des boosters, des vortex et des wormholes pour que la gravité guide une comète vers sa cible, et obtenez jusqu'à trois étoiles. Chaque énigme propose aussi une vue d'univers 3D procédurale. React et Three.js sont intégrés ; la progression est conservée dans localStorage (clé cosmos108) et aucun hôte tiers n'est contacté. Interface en roumain. Licence Apache-2.0.

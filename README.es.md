@@ -69,7 +69,7 @@ Descarga `index.html` (aprox. 1,1 MB) y ábrelo en un navegador; funciona sin in
 
 ## Licencia
 
-MIT — consulta el archivo LICENSE.
+Apache-2.0 — consulta el archivo LICENSE.
 
 ## Auditoría
 
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contacto: alexio@trom.tf
 
 ## Resumen
 
-The Incredible Cosmos es un juego de rompecabezas de gravedad en un único archivo, con 108 rompecabezas en 12 categorías temáticas: coloca planetas, estrellas, agujeros negros, boosters, vórtices y wormholes para que la gravedad dirija un cometa hasta su objetivo, ganando hasta tres estrellas. Cada rompecabezas ofrece además una vista procedural del universo en 3D. React y Three.js están incluidos; el progreso se guarda en localStorage (clave cosmos108) y no se contacta con ningún host de terceros. Interfaz en rumano. Licencia MIT.
+The Incredible Cosmos es un juego de rompecabezas de gravedad en un único archivo, con 108 rompecabezas en 12 categorías temáticas: coloca planetas, estrellas, agujeros negros, boosters, vórtices y wormholes para que la gravedad dirija un cometa hasta su objetivo, ganando hasta tres estrellas. Cada rompecabezas ofrece además una vista procedural del universo en 3D. React y Three.js están incluidos; el progreso se guarda en localStorage (clave cosmos108) y no se contacta con ningún host de terceros. Interfaz en rumano. Licencia Apache-2.0.

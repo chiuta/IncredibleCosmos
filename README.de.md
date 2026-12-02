@@ -69,7 +69,7 @@ Laden Sie `index.html` (ca. 1,1 MB) herunter und öffnen Sie sie in einem Browse
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE.
+Apache-2.0 — siehe Datei LICENSE.
 
 ## Audit
 

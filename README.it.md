@@ -69,7 +69,7 @@ Scarica `index.html` (circa 1,1 MB) e aprilo in un browser; funziona senza inter
 
 ## Licenza
 
-MIT — vedi il file LICENSE.
+Apache-2.0 — vedi il file LICENSE.
 
 ## Audit
 
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Contatto: alexio@trom.tf
 
 ## Riepilogo
 
-The Incredible Cosmos è un gioco di rompicapi di gravità in un unico file, con 108 rompicapi in 12 categorie tematiche: posiziona pianeti, stelle, buchi neri, booster, vortici e wormhole in modo che la gravità guidi una cometa verso il bersaglio, guadagnando fino a tre stelle. Ogni rompicapo offre anche una vista procedurale dell'universo in 3D. React e Three.js sono inclusi; i progressi sono conservati in localStorage (chiave cosmos108) e non viene contattato alcun host di terzi. Interfaccia in rumeno. Licenza MIT.
+The Incredible Cosmos è un gioco di rompicapi di gravità in un unico file, con 108 rompicapi in 12 categorie tematiche: posiziona pianeti, stelle, buchi neri, booster, vortici e wormhole in modo che la gravità guidi una cometa verso il bersaglio, guadagnando fino a tre stelle. Ogni rompicapo offre anche una vista procedurale dell'universo in 3D. React e Three.js sono inclusi; i progressi sono conservati in localStorage (chiave cosmos108) e non viene contattato alcun host di terzi. Interfaccia in rumeno. Licenza Apache-2.0.

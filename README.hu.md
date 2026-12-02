@@ -69,7 +69,7 @@ Töltsd le az `index.html` fájlt (kb. 1,1 MB), és nyisd meg böngészőben; in
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Audit
 
