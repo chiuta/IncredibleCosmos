@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță. Kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-A The Incredible Cosmos egyfájlos gravitációs fejtörőjáték 108 fejtörővel 12 tematikus kategóriában: helyezz el bolygókat, csillagokat, fekete lyukakat, boostereket, örvényeket és wormholeokat úgy, hogy a gravitáció egy üstököst a céljához vezessen, akár három csillagot is szerezve. Minden fejtörő procedurális 3D univerzumnézetet is kínál. A React és a Three.js be van építve; a haladás a localStorage-ban marad (cosmos108 kulcs), és nem veszi fel a kapcsolatot harmadik fél hosztjával. Román nyelvű felület. MIT licenc.
+A The Incredible Cosmos egyfájlos gravitációs fejtörőjáték 108 fejtörővel 12 tematikus kategóriában: helyezz el bolygókat, csillagokat, fekete lyukakat, boostereket, örvényeket és wormholeokat úgy, hogy a gravitáció egy üstököst a céljához vezessen, akár három csillagot is szerezve. Minden fejtörő procedurális 3D univerzumnézetet is kínál. A React és a Three.js be van építve; a haladás a localStorage-ban marad (cosmos108 kulcs), és nem veszi fel a kapcsolatot harmadik fél hosztjával. Román nyelvű felület. Apache-2.0 licenc.
