@@ -18,8 +18,8 @@
     "incrediblecosmos.progress",
     "incrediblecosmos.tut"
   ],
-  "sizeBytes": 1479147,
-  "sha256": "43f8842fc49c6f125703615ea0b157a243d6a6fc4b88695355b85641765335d4",
+  "sizeBytes": 1481449,
+  "sha256": "1910048f2974a2c4a607b3adf2b5f497c6fcb054188a878ee4cd035df93711e4",
   "csp": {
     "present": true,
     "directives": {
@@ -75,7 +75,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
