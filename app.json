@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "incrediblecosmos",
+  "slug": "IncredibleCosmos",
   "name": "The Incredible Cosmos",
   "version": "2.2.6",
   "updated": "2026-11-30",
@@ -18,8 +18,8 @@
     "incrediblecosmos.progress",
     "incrediblecosmos.tut"
   ],
-  "sizeBytes": 1512633,
-  "sha256": "c1c2aa21f1b6f603cef184a4db4e36068cc44a19893e8b58569b8530d488aa29",
+  "sizeBytes": 1512647,
+  "sha256": "5c1546f44dded69e33eea0b171f1fccc910573407573f7b0f8bfdee1b3d27a38",
   "csp": {
     "present": true,
     "directives": {
@@ -98,7 +98,7 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 7,
+      "perf": 6,
       "a11y": 100,
       "bp": 100,
       "seo": 92
