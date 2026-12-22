@@ -18,13 +18,13 @@
     "incrediblecosmos.progress",
     "incrediblecosmos.tut"
   ],
-  "sizeBytes": 1512647,
-  "sha256": "5c1546f44dded69e33eea0b171f1fccc910573407573f7b0f8bfdee1b3d27a38",
+  "sizeBytes": 1515085,
+  "sha256": "98365949cdf857474e6bb10b9ca1ae85aa189ef9f4e6217e84991b5c6ecb32ca",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×11",
+      "script-src": "sha256×12",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "font-src": "data:",
