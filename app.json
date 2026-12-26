@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "incrediblecosmos",
   "name": "The Incredible Cosmos",
-  "version": "2.2.7",
-  "updated": "2026-12-23",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Nu conduci cometa: o ghidezi cu gravitația. 108 puzzle-uri cosmice cu planete, stele, găuri negre și wormhole-uri, fiecare cu un univers 3D procedural. Un singur fișier HTML, complet offline.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
     "incrediblecosmos.progress",
     "incrediblecosmos.tut"
   ],
-  "sizeBytes": 1522228,
-  "sha256": "ff088498e72709bf7a0c43ec2d6a70c3603d131e19eadb5dd587308740c422e3",
+  "sizeBytes": 1522907,
+  "sha256": "90cb585d98162a00116c3a5d23eeaa422e6a446e88e2e1a1c11ff78d4c9a1c1b",
   "csp": {
     "present": true,
     "directives": {
