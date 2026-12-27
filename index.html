@@ -7243,7 +7243,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 /* Accesibilitate: inel de focus vizibil pentru navigare la tastatură. */
 :focus-visible{outline:2px solid #4a90d9;outline-offset:2px;border-radius:2px}
 </style>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pq3URqg48+UjcNcEPArDRfEywWhItgVSZTgCCbVGIBg=' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-TY6WJgzo4tvWetiEq/lmEDqeSUpwubXbMTAcrCf8PCg=' 'sha256-ZOFLc0lAd79qelofwhNpkbrKvSsmJ8USXrQ/6auw2Po=' 'sha256-Q6M4enlkWNnw/gYyNhvQxfOCLzyhJkDqXTeBf3BySWw=' 'sha256-JNIyfYS8bOwUCGrqmslz9ykJlfjobv786OrrxMbOKgc=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-7+wmJkVHAxOESPrcmXKaLTgJO/9yZP6rgnRmSntr4MM=' 'sha256-Kcz7QqGIVZSn+D8XlZapWGH2sw7o5YUxDCvcOlUcqD8=' 'sha256-Nq+0Hde1O7beDwe8lgE0iLxJ5gfZygXZzlgG63w4ZTQ=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nu conduci cometa: o ghidezi cu gravitația. 108 puzzle-uri cosmice cu planete, stele, găuri negre și wormhole-uri, fiecare cu un univers 3D procedural. Un singur fișier HTML, complet offline.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pq3URqg48+UjcNcEPArDRfEywWhItgVSZTgCCbVGIBg=' 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-TY6WJgzo4tvWetiEq/lmEDqeSUpwubXbMTAcrCf8PCg=' 'sha256-ZOFLc0lAd79qelofwhNpkbrKvSsmJ8USXrQ/6auw2Po=' 'sha256-Q6M4enlkWNnw/gYyNhvQxfOCLzyhJkDqXTeBf3BySWw=' 'sha256-JNIyfYS8bOwUCGrqmslz9ykJlfjobv786OrrxMbOKgc=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-7+wmJkVHAxOESPrcmXKaLTgJO/9yZP6rgnRmSntr4MM=' 'sha256-qBrQgXisQEryQ7SNcBwdPbHU3MWXTJf0B7bmZBYQuZA=' 'sha256-Nq+0Hde1O7beDwe8lgE0iLxJ5gfZygXZzlgG63w4ZTQ=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nu conduci cometa: o ghidezi cu gravitația. 108 puzzle-uri cosmice cu planete, stele, găuri negre și wormhole-uri, fiecare cu un univers 3D procedural. Un singur fișier HTML, complet offline.">
 <link rel="canonical" href="https://incrediblecosmos.chiuta.ro/">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
@@ -7820,6 +7820,8 @@ function pzSub(p) {
   var e = PZ_SUBT[p.s], i = PZ_SUBI[LANG];
   return e && i != null ? e[i] : p.s;
 }
+// Rotația vitezei cometei pentru nivelurile care altfel se câștigau fără obiecte (vezi tests/niveluri-banale).
+var PZ_ROT = {2:3,3:1,5:6,6:5,9:4,10:4,12:4,14:1,16:1,18:1,19:15,20:15,21:9,22:8,23:6,24:78,26:2,27:6,28:7,29:3,30:3,32:6,33:4,35:4,36:4,38:5,39:2,42:4,44:2,46:2,49:2,51:3,56:18,60:15,62:1,66:3,67:4,69:4,70:2,71:5,73:21,74:10,75:9,76:13,77:2,78:7,79:7,80:5,81:23,82:5,83:2,85:2,86:2,87:2,88:4,90:5,91:3,92:3,93:5,94:3,95:1,96:3,98:1,101:5,105:4,107:1,108:1};
 function mkPz(id, cat, name, sub, diff) {
   var seed = mkSeed(id * 7919 + diff * 131);
   var tA = sR(seed, 0, TAU),
@@ -7943,6 +7945,12 @@ function mkPz(id, cat, name, sub, diff) {
       t: "planet",
       c: 2 + diff
     }];
+  }
+  var k = PZ_ROT[id] || 0;
+  if (k) {
+    vA += (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 0.06;
+    fixed[1].vx = Math.cos(vA) * spd;
+    fixed[1].vy = Math.sin(vA) * spd;
   }
   var mt = 0;
   tools.forEach(function (t) {
@@ -9605,6 +9613,7 @@ function App() {
         bottom: 0,
         left: 0,
         right: 0,
+        zIndex: 10,
         background: "linear-gradient(to top,rgba(0,0,0,0.8),transparent)",
         padding: "10px 14px 14px",
         display: "flex",
